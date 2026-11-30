@@ -26,7 +26,7 @@ const geistMono = localFont({
 export const metadata = {
   metadataBase: new URL("https://www.oma.services"),
   icons: {
-    icon: "/images/oma-logo.png",
+    icon: "/images/oma-logo.svg",
     apple: "/images/oma-logo.png",
   },
   

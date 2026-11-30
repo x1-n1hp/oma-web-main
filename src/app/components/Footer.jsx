@@ -11,10 +11,10 @@ export default function Footer() {
             href="/"
             className="inline-flex items-center gap-2.5 text-base font-semibold text-oma-text"
           >
-            <Image
-              src="/images/oma-logo.png"
+            <img
+              src="/images/oma-logo.svg"
               alt=""
-              width={28}
+              width={33}
               height={28}
               className="h-7 w-auto"
             />

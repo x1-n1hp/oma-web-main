@@ -43,10 +43,10 @@ export default function Navbar() {
           href="/"
           className="inline-flex items-center gap-2.5 text-base font-semibold tracking-[-0.01em] text-oma-text"
         >
-          <Image
-            src="/images/oma-logo.png"
+          <img
+            src="/images/oma-logo.svg"
             alt=""
-            width={32}
+            width={38}
             height={32}
             className="h-8 w-auto"
           />
