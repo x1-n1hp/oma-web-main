@@ -137,7 +137,15 @@ export default function Footer() {
 
       <div className="mx-auto mt-12 flex w-full max-w-[1200px] flex-wrap items-center justify-between gap-4 border-t border-oma-line px-7 pt-6 text-xs text-oma-text3">
         <span>&copy; {new Date().getFullYear()} Oma Services</span>
-        <span>Biggleswade, Bedfordshire, UK</span>
+        <div className="flex flex-wrap items-center gap-4">
+          <a href="/privacy" className="text-oma-text2 transition-colors hover:text-oma-text">
+            Privacy Policy
+          </a>
+          <a href="/delete-account" className="text-oma-text2 transition-colors hover:text-oma-text">
+            Delete Account
+          </a>
+          <span>Biggleswade, Bedfordshire, UK</span>
+        </div>
       </div>
     </footer>
   );
